@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Secret Button Clicker",
+  "version": "1.0",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "icons": {
+    "16": "beach_16x16.png",
+    "32": "beach_32x32.png",
+    "48": "beach_48x48.png",
+    "128": "beach_128x128.png"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
